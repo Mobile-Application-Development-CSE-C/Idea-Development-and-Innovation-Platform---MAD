@@ -1,0 +1,38 @@
+# Flutter / Dart generated files
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+pubspec.lock
+coverage/
+
+# Android / Gradle generated files
+**/android/.gradle/
+**/android/local.properties
+**/android/captures/
+**/android/**/GeneratedPluginRegistrant.java
+**/*.apk
+**/*.aab
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+
+# OS and temporary cache files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Secrets and local environment configs
+.env
+*.env
+*.jks
+*.keystore
+key.properties
